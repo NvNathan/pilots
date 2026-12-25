@@ -6,6 +6,10 @@ A 3v3 hoverboard game: swing the ball at the end of your chain and score through
 
 **This game was made by [Claude Code](https://claude.com/claude-code), Anthropic's AI.**
 
+## Join the community
+
+Find players, report bugs and share your ideas on the **[Pilots Discord server](https://discord.gg/YbfHBGNJMz)**.
+
 ## Install
 
 1. Download **[Pilots.zip](https://github.com/NvNathan/pilots/releases/download/jeu/Pilots.zip)**.
